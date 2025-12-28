@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mimoza ✨ A Special Invitation from Saify</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fdf1f6, #f7f4ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2c2c2c;
+    }
+    .card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      width: 100%;
+      max-width: 420px;
+      border-radius: 24px;
+      padding: 32px 28px 36px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.08);
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 30px;
+      margin: 0 0 8px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #7a7a7a;
+      margin-bottom: 28px;
+    }
+    .reveal {
+      animation: fadeIn 0.8s ease;
+    }
+    .reveal p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 26px;
+    }
+    .restaurants {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    button {
+      border: none;
+      border-radius: 18px;
+      padding: 14px 18px;
+      font-size: 15px;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      background: linear-gradient(135deg, #f5c6d6, #e7d9ff);
+      color: #2c2c2c;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+    }
+    .choice {
+      display: none;
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      margin-top: 22px;
+      animation: fadeIn 0.8s ease;
+    }
+    .footer {
+      display: none;
+      margin-top: 28px;
+      font-size: 14px;
+      color: #8a8a8a;
+      font-family: 'Playfair Display', serif;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hi Mimoza ✨</h1>
+    <div class="subtitle">Something special is loading…</div>
+
+    <div class="reveal" id="reveal">
+      <p>
+        Mimoza 💗<br><br>
+        For a second… just pause.<br>
+        Because this little page isn’t random — and it isn’t a mistake either.
+        <br><br>
+        It’s me. Saify ✨<br><br>
+        I wanted to invite you in a way that feels a bit unexpected…<br>
+        something that makes you go <em>“wait… what’s happening?”</em> —<br>
+        and then smile when it clicks 🤍
+        <br><br>
+        This is your birthday invitation 💫<br>
+        A night just for you. Beautiful food, beautiful energy, and the vibe you’re in the mood for.
+        <br><br>
+        So tell me how you’re feeling…
+      </p>
+
+      <div class="restaurants">
+        <button onclick="choose('Epicurien')">Epicurien ✨<br><small>Elegant fine dining with live music</small></button>
+        <button onclick="choose('Lotus Club')">Lotus Club 🌙<br><small>Glamorous atmosphere with dance shows</small></button>
+        <button onclick="choose('La Trattoria')">La Trattoria 🍝<br><small>Cozy, romantic, cute date-night vibe</small></button>
+      </div>
+    </div>
+
+    <div class="choice" id="choice"></div>
+    <div class="footer" id="footer">💖 Bye bye Mimoza! Love you — can’t wait to celebrate you! See you on <strong>Friday, 9th of January</strong> ✨</div>
+  </div>
+
+  <script>
+    function choose(place) {
+      const choice = document.getElementById('choice');
+      choice.innerHTML = `You chose ✨<br><strong>${place}</strong><br><br>I love that choice already 💕<br>I’ll take care of everything.`;
+      choice.style.display = 'block';
+      document.getElementById('footer').style.display = 'block';
+
+      window.location.href = `mailto:?subject=Mimoza's Birthday Choice 💗&body=I choose: ${place}`;
+    }
+  </script>
+
+  <iframe width="
